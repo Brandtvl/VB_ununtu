@@ -1,0 +1,8 @@
+auto lo
+iface lo inet loopback
+
+auto enp0s3
+iface enp0s3 inet static
+    address 10.0.20.10
+    netmask 255.255.255.0
+    gateway 10.0.20.1

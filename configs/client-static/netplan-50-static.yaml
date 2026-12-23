@@ -1,0 +1,8 @@
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      addresses: [10.0.20.10/24]
+      routes:
+        - to: default
+          via: 10.0.20.1
