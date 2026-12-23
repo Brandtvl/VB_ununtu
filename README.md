@@ -24,7 +24,7 @@ client-dhcp --[net-dhcp  10.0.10.0/24]-- router --[net-static 10.0.20.0/24]-- cl
 
 ## Быстрый запуск (Ubuntu Server 24.04)
 
-1. Создайте ВМ router, поставьте систему. Пока сеть в NAT, выполните `sudo ./scripts/install-packages.sh` (ставит isc-dhcp-server, isc-dhcp-client, tcpdump).
+1. Создайте ВМ router, поставьте систему. Пока сеть в NAT, выполните `sudo bash scripts/install-packages.sh` (ставит isc-dhcp-server, isc-dhcp-client, tcpdump).
 2. Клонируйте ВМ router два раза в client-dhcp и client-static. При клонировании выберите «Сгенерировать новые MAC-адреса для всех сетевых адаптеров».
 3. Задайте сети адаптеров (таблица выше), в Internal Network.
 4. Проверьте имена интерфейсов командой `ip a`. Если они не enp0s3/enp0s8, поправьте в скриптах.
